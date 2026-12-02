@@ -6,7 +6,7 @@
 
 ###
 
-<p data-importer="text" align="left">🧸 19 years old.<br>💻 Systems Analysis and Development Student at the University of Fortaleza (UNIFOR.)<br>⚙️ Exploring Web Development and IoT.</p>
+<p data-importer="text" align="left">🧸 19 years old.<br>💻 Systems Analysis and Development Student at the University of Fortaleza (UNIFOR).<br>⚙️ Exploring Web Development and IoT.</p>
 
 ###
 
